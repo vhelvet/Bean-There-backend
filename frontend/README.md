@@ -1,6 +1,27 @@
-# Vue 3 + Vite
+# Bean There — web app (`frontend/`)
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Vue 3 single-page app for Bean There: browse cafés, view each café's menu, hours and reviews, sign up / log in, post
+reviews, save favorites and manage your profile. It talks to the Django API in [`../backend`](../backend).
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+**Stack:** Vue 3 · Vite · Vue Router · Pinia · Axios · Tailwind CSS
 
+## Run locally
+
+Start the backend first (see the [main README](../README.md)); it serves the API on `http://127.0.0.1:8000`. Then:
+
+```bash
+cd frontend
+npm install
+npm run dev        # http://localhost:5173
+```
+
+`npm run build` creates a production build in `dist/`.
+
+## Structure
+
+```
+src/views/        pages: home, sign-up, user profile, one page per café
+src/components/   login, search, favorites, settings, user info
+src/stores/       Pinia stores: signed-in user, favorites
+src/router/       routes
+```

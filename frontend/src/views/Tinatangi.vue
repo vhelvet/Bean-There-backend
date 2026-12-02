@@ -153,7 +153,7 @@ const submitFeedback = async () => {
 const fetchReviews = async () => {
   try {
     const response = await axios.get(`http://127.0.0.1:8000/reviews/?cafe=${CAFE_ID}`);
-    reviews.value = response.data;
+    reviews.value = response.data.results ?? response.data;
   } catch (error) {
     console.error('Error fetching reviews:', error);
   }

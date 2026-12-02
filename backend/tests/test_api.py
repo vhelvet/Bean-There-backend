@@ -114,3 +114,11 @@ class ReviewAndFavoriteTests(APITestCase):
         self.assertEqual(len(self.client.get("/favorite/user/").data["results"]), 1)
         self.assertEqual(self.client.post(f"/favorite/toggle/{self.cafe.id}/").status_code, 200)
         self.assertEqual(self.client.post("/favorite/toggle/9999/").status_code, 404)
+
+    def test_reviews_can_be_filtered_by_cafe(self):
+        other = Cafe.objects.create(name="Early Bird", opening_hours="6AM - 2PM")
+        self.auth(self.ana)
+        self.client.post("/reviews/", {"cafe": self.cafe.id, "rating": 5})
+        self.client.post("/reviews/", {"cafe": other.id, "rating": 3})
+        res = self.client.get("/reviews/", {"cafe": other.id})
+        self.assertEqual([r["cafe"] for r in res.data["results"]], [other.id])

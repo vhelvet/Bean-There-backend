@@ -1,11 +1,11 @@
 # Bean There — Café Discovery App
 
-REST API for **Bean There**, a café discovery app for Dasmariñas, Cavite. People can browse local cafés, filter by
+**Bean There** is a café discovery app for Dasmariñas, Cavite. People can browse local cafés, filter by
 services or by what's open at a given hour, leave ratings and reviews, and save favorites.
 
 ```
-backend/    Django REST API (this README)
-frontend/   Vite web app, to be added
+backend/    Django REST API (documented below)
+frontend/   Vue 3 + Vite web app (see frontend/README.md)
 ```
 
 
@@ -24,7 +24,8 @@ frontend/   Vite web app, to be added
 
 ## Tech stack
 
-Python · Django 5.1 · Django REST Framework · django-filter · django-cors-headers · MySQL (SQLite for local
+**Frontend:** Vue 3 · Vite · Vue Router · Pinia · Axios · Tailwind CSS  
+**Backend:** Python · Django 5.1 · Django REST Framework · django-filter · django-cors-headers · MySQL (SQLite for local
 development) · GitHub Actions
 
 ## API overview
@@ -82,7 +83,7 @@ Copy `.env.example` and export the values (or set them in your hosting environme
 python manage.py test
 ```
 
-13 API tests cover registration and login, café filtering, review permissions, rating recalculation, and favorites.
+14 API tests cover registration and login, café filtering, review permissions, rating recalculation, and favorites.
 CI runs them on every push and pull request, along with `manage.py check` and a missing-migrations check.
 
 ## Backend structure
@@ -96,6 +97,17 @@ favorite/       favorite toggle and list
 tests/          API tests
 cafes.json      sample café data
 ```
+
+## Running the full app
+
+1. Start the backend as above (`http://127.0.0.1:8000`).
+2. In a second terminal: `cd frontend && npm install && npm run dev`, then open `http://localhost:5173`.
+
+## Contributors
+
+Angel Melindo ([@vhelvet](https://github.com/vhelvet)), Christina Esico ([@christinaesico456](https://github.com/christinaesico456))
+and Criselda Perdito. The frontend's history comes from
+[christinaesico456/bean-there](https://github.com/christinaesico456/bean-there).
 
 ## Possible improvements
 
