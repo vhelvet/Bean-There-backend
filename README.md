@@ -8,7 +8,6 @@ backend/    Django REST API (this README)
 frontend/   Vite web app, to be added
 ```
 
-![CI](https://github.com/vhelvet/bean-there/actions/workflows/ci.yml/badge.svg)
 
 ## Features
 
