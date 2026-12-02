@@ -1,3 +1,20 @@
+<img src="docs/screenshots/hero.png" alt="Bean There — café discovery app" width="100%">
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Vue_3-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue 3">
+  <img src="https://img.shields.io/badge/Django_REST-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework">
+  <img src="https://img.shields.io/badge/Tests-14_passing-22C55E?style=for-the-badge" alt="14 API tests">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Pinia-FFD859?style=flat-square&logo=pinia&logoColor=black" alt="Pinia">
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+</p>
+
 # Bean There — Café Discovery App
 
 **Bean There** is a café discovery app for Dasmariñas, Cavite. People can browse local cafés, filter by
@@ -8,6 +25,19 @@ backend/    Django REST API (documented below)
 frontend/   Vue 3 + Vite web app (see frontend/README.md)
 ```
 
+
+## Screenshots
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/home.png" alt="Home"><br><sub><b>Home</b></sub></td>
+<td width="50%"><img src="docs/screenshots/cafe-directory.png" alt="Café directory"><br><sub><b>Café directory</b></sub></td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/cafe-page.png" alt="Café page"><br><sub><b>Café page</b>: menu, hours and reviews</sub></td>
+<td><img src="docs/screenshots/login.png" alt="Sign in"><br><sub><b>Sign in</b></sub></td>
+</tr>
+</table>
 
 ## Features
 
