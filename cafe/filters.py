@@ -49,7 +49,7 @@ class CafeFilter(FilterSet):
         """
         try:
             # Extract start and end times from the opening_hours string (e.g., '7AM - 12MN')
-            match = re.match(r'(\d{1,2}[APM]{2})\s*-\s*(\d{1,2}[APM]{2})', opening_hours)
+            match = re.match(r'(\d{1,2}(?:AM|PM|MN|NN))\s*-\s*(\d{1,2}(?:AM|PM|MN|NN))', opening_hours.upper())
             if not match:
                 raise ValueError("Invalid opening hours format.")
             
@@ -74,6 +74,8 @@ class CafeFilter(FilterSet):
         Example: '9AM' -> datetime.time(9, 0)
         """
         # Use the strptime method to parse the time into a datetime object, then extract the time part
+        # Filipino notation: 12MN = midnight, 12NN = noon.
+        time_str = time_str.strip().upper().replace('MN', 'AM').replace('NN', 'PM')
         try:
             time_obj = datetime.strptime(time_str, '%I%p')
             return time_obj.time()
