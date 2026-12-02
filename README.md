@@ -106,7 +106,7 @@ cafes.json      sample café data
 ## Contributors
 
 Angel Melindo ([@vhelvet](https://github.com/vhelvet)), Christina Esico ([@christinaesico456](https://github.com/christinaesico456))
-and Criselda Perdito. The frontend's history comes from
+and Criselda. The frontend's history comes from
 [christinaesico456/bean-there](https://github.com/christinaesico456/bean-there).
 
 ## Possible improvements
