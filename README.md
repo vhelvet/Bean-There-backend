@@ -1,11 +1,14 @@
-# Bean There — Café Discovery API
+# Bean There — Café Discovery App
 
 REST API for **Bean There**, a café discovery app for Dasmariñas, Cavite. People can browse local cafés, filter by
 services or by what's open at a given hour, leave ratings and reviews, and save favorites.
 
-Built with Django REST Framework as the backend for a separate web frontend (Vite, served on `localhost:5173`, not in this repository).
+```
+backend/    Django REST API (this README)
+frontend/   Vite web app, to be added
+```
 
-![CI](https://github.com/vhelvet/bean-there-api/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/vhelvet/bean-there/actions/workflows/ci.yml/badge.svg)
 
 ## Features
 
@@ -49,8 +52,8 @@ Authenticated requests send `Authorization: Token <token>`.
 Requires Python 3.11+.
 
 ```bash
-git clone https://github.com/vhelvet/bean-there-api.git
-cd bean-there-api
+git clone https://github.com/vhelvet/bean-there.git
+cd bean-there/backend
 python -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -83,7 +86,7 @@ python manage.py test
 13 API tests cover registration and login, café filtering, review permissions, rating recalculation, and favorites.
 CI runs them on every push and pull request, along with `manage.py check` and a missing-migrations check.
 
-## Project structure
+## Backend structure
 
 ```
 Bean_There/     project settings and URL routing
